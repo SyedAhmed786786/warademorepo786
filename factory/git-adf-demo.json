@@ -1,0 +1,16 @@
+{
+	"name": "git-adf-demo",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "swedencentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4107e9d3-3781-46e7-8af7-b5e75e4e6a5b",
+		"tenantId": "c933a621-7ee6-4d23-b183-5879f48566b9"
+	}
+}
