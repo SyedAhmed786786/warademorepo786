@@ -5,6 +5,12 @@
 		"factoryName": {
 			"value": "git-adf-demo"
 		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://storageengproj1.dfs.core.windows.net/"
+		},
 		"containerUri": {
 			"value": ""
 		},
